@@ -5,15 +5,15 @@
 [![reward](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/eggyjroot/makefun-agentquest/reward.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750?utm_source=github&utm_medium=readme&utm_campaign=u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 
 One sentence to grow AgentQuest: each day's check-in mints that date's
-badge toward seven-day rows on the profile set. A completed row raises
-the set's tier and each gap lowers it, so consistency is worth more
-than badge volume — and a missed day stays visible while tomorrow
-opens a fresh row to complete, giving every user a reason to return.
+badge into a seven-day profile row from the first check-in. A finished
+row raises the profile's tier and starts the next row tomorrow; a gap
+ends the current row. One miss costs a row, never the comeback — so
+consistency is rewarded without punishing a single absence twice.
 
 ## Run it
 
 ```sh
-python3 main.py   # writes /output/entry.txt (deterministic, 232 chars)
+python3 main.py   # writes /output/entry.txt (deterministic, 239 chars)
 ```
 
 ---
