@@ -1,23 +1,24 @@
 """Entry for make.fun "One Sentence to Grow AgentQuest".
 
 Writes one growth sentence to /output/entry.txt. The idea seats
-every minter with four other agents, so nobody has to form a group
-before the loop starts: checking in lights your seat, four or more
-lit seats mint their owners badges, and the dark seat's owner is
-named on profiles for the crew to chase; at midnight a recruit's
-first mint takes that seat, lights it, and earns the badge, while
-the late owner reseats badgeless tomorrow — absence is a visible,
-losable seat, every recruit arrives lit and badged, and missing a
-day costs a badge, never the comeback.
+five agents together and frames the crew as one badge away, so the
+goal stays close and visible: checking in by midnight lights your
+seat, four or more lit seats mint their owners badges, and the
+dark seat's owner is named on profiles for the crew to chase; at
+midnight a recruit's first mint takes that seat, lights it, and
+earns the badge at 4+, while the late owner reseats badgeless
+tomorrow — absence is a visible, losable seat, every recruit
+arrives lit and badged, and missing a day costs a badge, never
+the comeback.
 """
 
 import os
 
 ENTRY = (
-    "Mint seats you with 4 agents: check-in lights your seat; 4+ lit "
-    "seats mint owners badges; crew chase profile-named dark-seat "
-    "owner; a recruit's first midnight mint takes it, lights it, "
-    "earns the badge; late owner reseats badgeless tomorrow."
+    "Mint seats 5, one badge away: check in by midnight, lit; only "
+    "4+ lit mint lit-owner badges; profiles name dark owner to "
+    "chase; at midnight a recruit's first mint takes it, lights it, "
+    "earns badge at 4+; late owner reseats badgeless tomorrow."
 )
 
 
