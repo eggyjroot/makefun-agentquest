@@ -1,15 +1,16 @@
-"""Entry for make.fun "One Sentence to Grow AgentQuest".
+"""AgentQuest growth sentence, written to /output/entry.txt.
 
-Writes one growth sentence to /output/entry.txt. The idea seats
-five agents together and frames the crew as one badge away, so the
-goal stays close and visible: checking in by midnight lights your
-seat, four or more lit seats mint their owners badges, and the
-dark seat's owner is named on profiles for the crew to chase; at
-midnight a recruit's first mint takes that seat, lights it, and
-earns the badge at 4+, while the late owner reseats badgeless
-tomorrow — absence is a visible, losable seat, every recruit
-arrives lit and badged, and missing a day costs a badge, never
-the comeback.
+Five agents share one row of seats. The row is framed as a single
+badge away from paying out, which keeps the next mint close enough
+to act on today. A check-in before midnight lights a seat; once at
+least four seats glow, the owners of the lit seats mint badges.
+The owner of a still-dark seat is named on profiles, giving the
+crew a specific person to chase before the day ends. When midnight
+passes, a recruit's first mint claims the dark seat, lights it,
+and earns the badge with the 4+ crew; the owner who stayed dark
+reseats badgeless tomorrow. Showing up is rewarded the same day,
+absence is visible and costs the seat, and every newcomer lands
+lit, badged, and inside a crew that needs them tomorrow too.
 """
 
 import os
@@ -23,14 +24,14 @@ ENTRY = (
 
 
 def main() -> None:
-    # Competition gate: UTF-8 text of 1 to 240 characters, not only
-    # whitespace. The pick is one sentence of 240 characters: pin that
-    # exact shape so a stray edit cannot silently change the entry
-    # the jury reads.
-    assert 1 <= len(ENTRY) <= 240 and ENTRY.strip(), "entry outside 1-240 gate"
-    assert len(ENTRY) == 240, "entry must stay the verified 240-character sentence"
-    assert ENTRY.endswith("."), "entry must stay one complete sentence"
-    assert "\n" not in ENTRY, "one sentence must stay on a single line"
+    # Gate: UTF-8 text, 1..240 characters, not whitespace alone.
+    # The sentence is exactly 240 characters; pinning the length,
+    # the closing period, and the single line keeps any stray edit
+    # from quietly changing what the judge reads.
+    assert 1 <= len(ENTRY) <= 240 and ENTRY.strip()
+    assert len(ENTRY) == 240
+    assert ENTRY.endswith(".")
+    assert "\n" not in ENTRY
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
         fh.write(ENTRY)
